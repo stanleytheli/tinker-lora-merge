@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinker-lora-merge"
+version = "0.1.0"
+description = "Merge split-layout (Tinker) LoRA adapters into fused-layout HF checkpoints, with verification."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "safetensors>=0.4",
+    "huggingface_hub>=0.20",
+    "transformers>=4.40",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+tinker-lora-merge = "tinker_lora_merge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tinker_lora_merge*"]

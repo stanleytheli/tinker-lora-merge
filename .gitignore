@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# local secrets — never commit
+.env
+.env.*
+
+# scratch merge outputs
+out/
+merged/
+*.safetensors
